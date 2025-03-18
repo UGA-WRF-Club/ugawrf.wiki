@@ -1,3 +1,5 @@
+# Here are all the variables with their provided descriptions I've found in our WRF (there are probably more I couldn't find). Whether or not they work is a different story. 
+
 XLAT - LATITUDE, SOUTH IS NEGATIVE  
 
 XLONG - LONGITUDE, WEST IS NEGATIVE  
